@@ -10,7 +10,40 @@
 <atom:link href="https://zl1212-ship-it.github.io/education-methods/index.xml" rel="self" type="application/rss+xml"/>
 <description>Notes on credible impact evaluation and measurement in education.</description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Wed, 25 Nov 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>When the survey says the program hurt</title>
+  <dc:creator>Yuxia Liang</dc:creator>
+  <link>https://zl1212-ship-it.github.io/education-methods/posts/survey-outcomes/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Here is a study worth remembering whenever an evaluation measures its outcome with a survey. Researchers <a href="https://doi.org/10.3102/0162373715597298">surveyed 1,368 eighth graders</a> and, for the students who had applied to oversubscribed charter schools, compared lottery winners with lottery losers. Attending one of those schools raised test scores and attendance. It also <em>lowered</em> students’ self-reported self-control and grit. Read the survey at face value and the conclusion writes itself: these schools damage children’s character while teaching them math.</p>
+<p>The researchers offer a different explanation, and they call their evidence for it suggestive. Students answer “I am a hard worker” by comparing themselves to the people around them. Move a student into a school full of hard workers and her honest self-rating can drop, because the people she compares herself with have changed. The term is reference bias: the survey score can move even when the trait it is meant to measure has not.</p>
+<section id="why-this-matters-most-for-survey-outcomes" class="level2">
+<h2 class="anchored" data-anchor-id="why-this-matters-most-for-survey-outcomes">Why this matters most for survey outcomes</h2>
+<p>Evaluations reach for surveys when the outcome that matters has no test: engagement, belonging, confidence, school climate. The instinct is right; those outcomes are often the point. But a self-report scale is an instrument whose zero point travels with the context, and programs <em>change</em> the context. That is the exact situation where <a href="../../posts/measurement-invariance/">a score can stop meaning the same thing in the two groups you’re comparing</a>, which is the comparison the whole evaluation rests on.</p>
+<p>Three quieter problems ride along. Short, homemade scales are noisy, and <a href="../../posts/03-measurement-before-models/">noise in the outcome shrinks the standardized effect and costs power</a>, so a real gain can vanish into an unreliable instrument. Ceilings do the same job from the other side: when the baseline average is 4.5 out of 5, the survey has nowhere to record improvement. And students notice who is asking; when the program’s own staff hand out a non-anonymous questionnaire about the program, some students will answer partly to please a teacher they like.</p>
+</section>
+<section id="what-the-careful-studies-do" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-careful-studies-do">What the careful studies do</h2>
+<p>The pattern is recognizable by now, because it is the same pattern as everywhere else on this blog: the credible studies show their work. They use validated scales rather than five items written the week before. They check that the instrument behaves the same way in both groups before comparing means. They administer anonymously, away from the program’s staff. They <a href="../../posts/preregistration/">name the outcome in advance</a>, so the friendliest of six scales can’t quietly become the headline. And they look for behavioral corroboration: if self-reported engagement rose but attendance and coursework didn’t move, they say so and let the tension show.</p>
+</section>
+<section id="the-read-ive-landed-on" class="level2">
+<h2 class="anchored" data-anchor-id="the-read-ive-landed-on">The read I’ve landed on</h2>
+<p>I still think survey outcomes are worth measuring; for much of what education is for, they are the only window we have. I just treat a survey score as a reading from an instrument that can drift. The lottery study’s authors read the drop as a likely sign that students were judging themselves against a higher bar. I trust an evaluation more when it checks for that kind of drift and shows me the check.</p>
+<p><em>I build <a href="https://CRAN.R-project.org/package=baselinr"><code>baselinr</code></a>, a small R package for baseline-equivalence tables. <a href="https://zl1212-ship-it.github.io/education-methods/index.xml">Subscribe via RSS</a> to follow along.</em></p>
+
+
+</section>
+
+ ]]></description>
+  <category>measurement</category>
+  <guid>https://zl1212-ship-it.github.io/education-methods/posts/survey-outcomes/</guid>
+  <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title>What universities wrote into their AI rules after ChatGPT</title>
   <dc:creator>Yuxia Liang</dc:creator>
@@ -1169,104 +1202,6 @@ font-style: inherit;"># observed, dropping the one DIF item</span></span></code>
  ]]></description>
   <category>measurement</category>
   <guid>https://zl1212-ship-it.github.io/education-methods/posts/measurement-invariance/</guid>
-  <pubDate>Wed, 24 Jun 2026 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Measurement before models: the check most evaluations skip</title>
-  <dc:creator>Yuxia Liang</dc:creator>
-  <link>https://zl1212-ship-it.github.io/education-methods/posts/03-measurement-before-models/</link>
-  <description><![CDATA[ 
-
-
-
-
-<p>The saddest sentence in program evaluation is “the program didn’t work,” when what actually happened was “we measured it with a broken ruler.” Those two get mixed up constantly, and the second one wears the first one’s clothes.</p>
-<p>Here’s the part that stings: teams will spend months on the design, the randomization, the comparison group, the matching, and then about ten minutes on the thing they actually measure. And then they’re surprised by a null result.</p>
-<section id="what-a-noisy-outcome-quietly-does" class="level2">
-<h2 class="anchored" data-anchor-id="what-a-noisy-outcome-quietly-does">What a noisy outcome quietly does</h2>
-<p>Random measurement error in your outcome doesn’t just scatter the points around a bit. It inflates the variance of the outcome, which widens your standard errors, which costs you power. And because the standard deviation in your effect size denominator just got bigger, the standardized effect you can report <em>shrinks</em>. You can run a flawless design on a bad measure and find nothing, not because the program failed, but because your ruler was made of rubber.</p>
-<p>So before the model, check the ruler.</p>
-</section>
-<section id="reliability-what-one-number-hides" class="level2">
-<h2 class="anchored" data-anchor-id="reliability-what-one-number-hides">Reliability: what one number hides</h2>
-<p>Reliability usually shows up as a single coefficient, Cronbach’s alpha most of the time, and gets a nod on the way to the regression. But that one number is hiding things. Alpha climbs with the number of items, not only their quality, so a long mediocre scale can post a comfortable one. It leans on the items being roughly interchangeable, and when they aren’t it can mislead in either direction (which is why a lot of measurement people reach for McDonald’s omega instead). And a high alpha is not proof your items measure one thing.</p>
-<p>A “respectable” reliability can also just be too low for <em>your</em> claim. Detecting a small effect on a moderately unreliable outcome can demand far more sample than you have. The reliability you need is a function of the effect you’re chasing, not a fixed bar you clear once and forget.</p>
-</section>
-<section id="validity-briefly" class="level2">
-<h2 class="anchored" data-anchor-id="validity-briefly">Validity, briefly</h2>
-<p>Reliability is consistency. Validity is aboutness. A bathroom scale that reads three pounds heavy every single time is perfectly reliable and perfectly wrong. For an outcome, the evidence worth showing is whether the items cover the construct, whether the data back the dimensions you claim, and whether the measure relates to things it should and not to things it shouldn’t. You don’t need all of it for every study. You do need to stop claiming more than your evidence supports.</p>
-</section>
-<section id="a-check-you-can-actually-run" class="level2">
-<h2 class="anchored" data-anchor-id="a-check-you-can-actually-run">A check you can actually run</h2>
-<p>Before you trust an outcome, look at it. On your own data, not invented numbers, look at the item behavior and an internal consistency estimate for each key construct:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><span class="co" style="color: #5E5E5E;
-background-color: null;
-font-style: inherit;"># On YOUR data. Do not report invented coefficients.</span></span>
-<span id="cb1-2"><span class="co" style="color: #5E5E5E;
-background-color: null;
-font-style: inherit;"># items &lt;- your_data[, c("q1", "q2", "q3", "q4")]</span></span>
-<span id="cb1-3"><span class="co" style="color: #5E5E5E;
-background-color: null;
-font-style: inherit;"># psych::alpha(items)       # internal consistency + item level diagnostics</span></span>
-<span id="cb1-4"><span class="co" style="color: #5E5E5E;
-background-color: null;
-font-style: inherit;"># psych::omega(items)       # model based reliability</span></span>
-<span id="cb1-5"><span class="co" style="color: #5E5E5E;
-background-color: null;
-font-style: inherit;"># psych::fa.parallel(items) # how many dimensions are actually in there?</span></span></code></pre></div></div>
-<p>Read the item level output, not just the headline. An item that barely correlates with the rest, or a “scale” that turns out to be two factors in a trench coat, will tell you more than alpha ever does alone.</p>
-</section>
-<section id="why-this-goes-before-the-impact-model" class="level2">
-<h2 class="anchored" data-anchor-id="why-this-goes-before-the-impact-model">Why this goes before the impact model</h2>
-<p>Because everything downstream inherits it. Here’s the same point, simulated. The program has a <em>real</em> effect, true standardized 0.5. The only thing I change is how reliably the outcome is measured:</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: right;">Outcome reliability</th>
-<th style="text-align: right;">Observed effect</th>
-<th style="text-align: right;">Power</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: right;">1.00</td>
-<td style="text-align: right;">0.50</td>
-<td style="text-align: right;">70%</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">0.80</td>
-<td style="text-align: right;">0.45</td>
-<td style="text-align: right;">60%</td>
-</tr>
-<tr class="odd">
-<td style="text-align: right;">0.60</td>
-<td style="text-align: right;">0.39</td>
-<td style="text-align: right;">48%</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">0.40</td>
-<td style="text-align: right;">0.31</td>
-<td style="text-align: right;">34%</td>
-</tr>
-</tbody>
-</table>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="https://zl1212-ship-it.github.io/education-methods/posts/03-measurement-before-models/fig-attenuation.png" class="img-fluid figure-img"></p>
-<figcaption>As outcome reliability falls, the observed effect and the power both fall.</figcaption>
-</figure>
-</div>
-<p>Same program. Same design. Same sample. Only the ruler gets noisier, and the effect you’d report slides from 0.50 to 0.31 while your power to see <em>anything</em> falls from 70% to 34%. Half your ability to detect a real effect, gone, because the outcome measure was weak.</p>
-<p>Measurement isn’t the boring prelude to the real analysis. On a bad measure, it <em>is</em> the result. Check the ruler before you trust the measurement.</p>
-<hr>
-<p><em>I build <a href="https://CRAN.R-project.org/package=baselinr"><code>baselinr</code></a>, a small R package for baseline-equivalence tables. <a href="https://zl1212-ship-it.github.io/education-methods/index.xml">Subscribe via RSS</a> to follow along.</em></p>
-
-
-</section>
-
- ]]></description>
-  <category>measurement</category>
-  <guid>https://zl1212-ship-it.github.io/education-methods/posts/03-measurement-before-models/</guid>
   <pubDate>Wed, 24 Jun 2026 00:00:00 GMT</pubDate>
 </item>
 </channel>
