@@ -2,6 +2,7 @@
   {
     "listing": "/index.html",
     "items": [
+      "/posts/ai-judge-second-person/index.html",
       "/posts/survey-outcomes/index.html",
       "/posts/ai-rules-after-chatgpt/index.html",
       "/posts/months-of-learning/index.html",
@@ -16,14 +17,14 @@
       "/posts/matched-on-observables/index.html",
       "/posts/reading-evaluations/index.html",
       "/posts/composite-verdict/index.html",
-      "/posts/controls-collider/index.html",
-      "/posts/text-classifier-error/index.html",
-      "/posts/02-effect-sizes-wwc/index.html",
-      "/posts/clustering-independence/index.html",
       "/posts/value-added-scores/index.html",
+      "/posts/clustering-independence/index.html",
+      "/posts/text-classifier-error/index.html",
       "/posts/01-baseline-table/index.html",
+      "/posts/02-effect-sizes-wwc/index.html",
       "/posts/measurement-invariance/index.html",
-      "/posts/03-measurement-before-models/index.html"
+      "/posts/03-measurement-before-models/index.html",
+      "/posts/controls-collider/index.html"
     ]
   }
 ]
